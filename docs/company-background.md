@@ -111,7 +111,6 @@ from anonymized case studies:
 - **$480K** annual profit increase - regional roofing contractor (6 months); EBITDA 7% → 19%.
 - **600%** YoY assessment throughput growth - national health-tech / telehealth platform; 4.5x LTV:CAC; patient wait 9 mo → 3 days; $20M annualized pipeline.
 - **29%** more monthly billables - estate-planning law firm (no added attorney hours); processing 23 → 11 days.
-- **$2.1M** recurring contract backlog (90 days) - private utility services company; bid-win rate 18% → 42%.
 
 > **Important:** these are **anonymized, self-reported marketing claims** with no
 > named clients - typical for confidential advisory work, but unverified. Always

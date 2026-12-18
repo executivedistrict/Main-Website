@@ -40,7 +40,7 @@ liveness signals).
 ### Modules (`src/lib/jacob/`)
 
 - `context.ts` - exports `DEFAULT_CONTEXT`, copied VERBATIM from
-  `docs/jacob-concierge-plugin-v2/server.js` (lines 35-71), plus
+  `docs/jacob-concierge-plugin-v2/server.js` (lines 35-70), plus
   `buildContext(visitorName?, visitorCompany?)` reproducing the plugin's
   visitor-info concatenation. The context string must not be edited or
   "fixed" (owner follow-up, see `open-questions.md`). Add

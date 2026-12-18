@@ -3,7 +3,7 @@ import "server-only";
 /**
  * Jacob AI concierge conversational context, ported from
  * docs/jacob-concierge-plugin-v2/server.js. The DEFAULT_CONTEXT string is a
- * VERBATIM copy of the plugin's template literal (server.js lines 35-71).
+ * VERBATIM copy of the plugin's template literal (server.js lines 35-70).
  * Do not edit or "fix" the wording, even where it contradicts site copy;
  * reconciling it is an open owner decision
  * (plans/004-jacob-concierge/open-questions.md).
@@ -23,7 +23,6 @@ THE THREE CORE PROBLEMS WE SOLVE:
 PROVEN RESULTS:
 - $480K profit increase in first year for a services firm
 - 600% year-over-year revenue growth for a tech company
-- $2.1M recurring revenue backlog built in 18 months
 - 29% increase in billable utilization across a consulting firm
 
 IDEAL CLIENT PROFILE:

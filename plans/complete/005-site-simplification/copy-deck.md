@@ -219,7 +219,7 @@ Subline (kept): "Here's what happens when you reach out."
 
 ### Metrics band - KEEP, plus one added line (+6 words)
 
-The four metrics and their context lines are unchanged. Per the claims policy
+The three metrics and their context lines are unchanged. Per the claims policy
 (CLAUDE.md), add one small footnote line under the band:
 
 > Self-reported results from anonymized engagements.
@@ -300,7 +300,7 @@ About, Results, plus the Book CTA) is clearer for this audience.
 ## Results (`/results`)
 
 Target: <= 450 words. Structure: hero (with disclaimer), aggregate metrics,
-four case studies, closing CTA. The mid-page CTA band is cut. Case-study
+three case studies, closing CTA. The mid-page CTA band is cut. Case-study
 shape change for Phase 1: `situation` / `whatWeDid` / `bottomLine` collapse
 into a single `summary: string`; the `results` grids keep their values and
 labels.
@@ -322,9 +322,9 @@ line under the subline):
 > Results below are self-reported from anonymized client engagements and are
 > not independently verified.
 
-### Aggregate metrics strip - KEEP (22 words)
+### Aggregate metrics strip - KEEP (16 words)
 
-All four metrics and labels unchanged.
+All three metrics and labels unchanged.
 
 ### Case study 01, Regional Roofing Contractor - REWRITE (172 -> 71 words)
 
@@ -370,20 +370,6 @@ Results grid:
 - 9 mo → 3 days - Patient wait time reduced
 - $20M - Annualized revenue pipeline
 
-### Case study 04, Private Utility Services Company - REWRITE (166 -> 70 words)
-
-> A new utility services division with unstructured bidding and heavy
-> equipment costs, struggling to win municipal work. We built a bid pricing
-> model, a municipal contracting readiness package, and a capital equipment
-> ROI model.
-
-Results grid:
-
-- $2.1M - Recurring backlog secured (3 multi-year municipal contracts)
-- 18% → 42% - Bid-win conversion rate (in 90 days)
-- -27% - Equipment downtime costs reduced
-- -33% - Fuel cost inefficiencies eliminated
-
 ### Mid-page CTA band - CUT (28 words)
 
 One CTA per page; the closing CTA remains.
@@ -395,7 +381,7 @@ One CTA per page; the closing CTA remains.
 
 Button (kept): "Book a Confidential Discovery Call"
 
-**Results total after: ~367 words. Target <= 450.**
+**Results total after: ~291 words. Target <= 450.**
 
 ---
 
@@ -638,10 +624,10 @@ excludes names/roles/group labels (unchanged data); with them it is ~601.
 | ---- | -----: | ----: | -----: | ------ |
 | Home | ~1,007 | ~797 | <= 800 | Meets |
 | How We Work | ~835 | 0 (177 merged into Home) | removed | Meets |
-| Results | ~797 | ~367 | <= 450 | Meets |
+| Results | ~797 | ~291 | <= 450 | Meets |
 | About | ~847 | ~545 | <= 550 | Meets |
 | Book | ~237 | ~187 | <= 300 | Meets |
-| **Total** | **~3,723** | **~1,896** | ~2,300-2,500 | Under plan ceiling |
+| **Total** | **~3,723** | **~1,820** | ~2,300-2,500 | Under plan ceiling |
 
 The site total lands below the README's ~2,300-2,500 estimate because the
 per-page ceilings sum lower once /how-we-work is removed; nothing was cut

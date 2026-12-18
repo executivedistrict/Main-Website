@@ -38,7 +38,6 @@ export const hero = {
 export const aggregateMetrics: AggregateMetric[] = [
   { value: "$480K", label: "Annual profit increase in 6 months" },
   { value: "600%", label: "Year-over-year assessment growth" },
-  { value: "$2.1M", label: "Recurring contract backlog in 90 days" },
   { value: "4.5x", label: "LTV:CAC ratio optimized" },
 ];
 
@@ -90,28 +89,6 @@ export const caseStudies: CaseStudy[] = [
       { value: "4.5x", label: "LTV:CAC ratio optimized" },
       { value: "9 mo → 3 days", label: "Patient wait time reduced" },
       { value: "$20M", label: "Annualized revenue pipeline" },
-    ],
-    tone: "white",
-  },
-  {
-    number: "04",
-    industry: "Utility Infrastructure & Energy Services",
-    title: "Private Utility Services Company",
-    summary:
-      "A new utility services division with unstructured bidding and heavy equipment costs, struggling to win municipal work. We built a bid pricing model, a municipal contracting readiness package, and a capital equipment ROI model.",
-    results: [
-      {
-        value: "$2.1M",
-        label: "Recurring backlog secured",
-        context: "3 multi-year municipal contracts",
-      },
-      {
-        value: "18% → 42%",
-        label: "Bid-win conversion rate",
-        context: "In 90 days",
-      },
-      { value: "-27%", label: "Equipment downtime costs reduced" },
-      { value: "-33%", label: "Fuel cost inefficiencies eliminated" },
     ],
     tone: "mist",
   },

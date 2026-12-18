@@ -196,11 +196,6 @@ export const metrics: Metric[] = [
     label: "Increase in monthly billables",
     context: "Law firm · no added hours",
   },
-  {
-    value: "$2.1M",
-    label: "Recurring contract backlog",
-    context: "Utility services · 90 days",
-  },
 ];
 
 /** Claims-policy footnote rendered under the metrics band. */

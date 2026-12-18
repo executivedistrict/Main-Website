@@ -13,20 +13,17 @@ export const metadata: Metadata = {
 
 /**
  * /results - Client Results page per the approved plan-005 copy deck:
- * hero (with claims disclaimer), aggregate metrics strip, four case
+ * hero (with claims disclaimer), aggregate metrics strip, the case
  * studies, and a closing CTA.
  */
 export default function ResultsPage() {
-  const [roofing, lawFirm, healthTech, utility] = caseStudies;
-
   return (
     <>
       <ResultsHero />
       <AggregateMetrics />
-      <CaseStudySection study={roofing} />
-      <CaseStudySection study={lawFirm} />
-      <CaseStudySection study={healthTech} />
-      <CaseStudySection study={utility} />
+      {caseStudies.map((study) => (
+        <CaseStudySection key={study.number} study={study} />
+      ))}
       <ClosingCta />
     </>
   );
