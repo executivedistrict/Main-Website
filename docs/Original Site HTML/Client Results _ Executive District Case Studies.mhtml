@@ -147,10 +147,6 @@ ATE METRICS =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
       <div class=3D"agg-label">Year-over-year assessment growth</div>
     </div>
     <div class=3D"agg-item fade-up" style=3D"transition-delay:0.2s;">
-      <div class=3D"agg-number">$2.1M</div>
-      <div class=3D"agg-label">Recurring contract backlog in 90 days</div>
-    </div>
-    <div class=3D"agg-item fade-up" style=3D"transition-delay:0.3s;">
       <div class=3D"agg-number">4.5x</div>
       <div class=3D"agg-label">LTV:CAC ratio optimized</div>
     </div>
@@ -386,80 +382,6 @@ div>
           <div class=3D"cs-result-label">Annualized revenue pipeline</div>
           <div class=3D"cs-result-context">National treatment expansion</di=
 v>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D CASE S=
-TUDY 4: UTILITY =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D -->
-<section class=3D"case-study">
-  <div class=3D"case-study-inner">
-    <div class=3D"cs-header fade-up">
-      <div class=3D"cs-number">04</div>
-      <div class=3D"cs-header-text">
-        <div class=3D"cs-industry">Utility Infrastructure &amp; Energy Serv=
-ices</div>
-        <h2 class=3D"cs-title">Private Utility Services Company</h2>
-      </div>
-    </div>
-
-    <div class=3D"cs-body">
-      <div class=3D"cs-narrative fade-up">
-        <div class=3D"cs-section-label">The Situation</div>
-        <p class=3D"cs-text">A newly formed utility services division activ=
-e in electrical line repair, trenching, and grid maintenance faced fragment=
-ation in service offerings, unstructured bid estimation, and high capital e=
-quipment burden. Operating on manual quoting with an overextended workforce=
-, the company struggled to prove reliability to municipalities and major co=
-ntractors.</p>
-
-        <div class=3D"cs-section-label">What We Did</div>
-        <p class=3D"cs-text">Built a bid structuring and pricing model base=
-d on equipment utilization, crew deployment, risk adjustment, and seasonal =
-demand. Developed a municipal contracting readiness package including bondi=
-ng preparation, safety certification documentation, and performance trackin=
-g metrics. Designed a capital equipment ROI model balancing leasing, deprec=
-iation, repair risk, and cost amortization. Introduced a field operations a=
-ccountability framework with project durations, safety logs, and performanc=
-e metrics.</p>
-
-        <div class=3D"bottom-line">
-          <div class=3D"bottom-line-label">Bottom Line</div>
-          <p>Converted a fragmented field service provider into a contract-=
-ready, asset-leveraged utility partner trusted by public-sector clients and=
- positioned for regional expansion.</p>
-        </div>
-      </div>
-
-      <div class=3D"cs-results-panel fade-up" style=3D"transition-delay:0.1=
-5s;">
-        <div class=3D"cs-results-title">Key Results</div>
-        <div class=3D"cs-result-item">
-          <div class=3D"cs-result-number">$2.1M</div>
-          <div class=3D"cs-result-label">Recurring backlog secured</div>
-          <div class=3D"cs-result-context">3 multi-year municipal contracts=
-</div>
-        </div>
-        <div class=3D"cs-result-divider"></div>
-        <div class=3D"cs-result-item">
-          <div class=3D"cs-result-number">18% =E2=86=92 42%</div>
-          <div class=3D"cs-result-label">Bid-win conversion rate</div>
-          <div class=3D"cs-result-context">In 90 days</div>
-        </div>
-        <div class=3D"cs-result-divider"></div>
-        <div class=3D"cs-result-item">
-          <div class=3D"cs-result-number">-27%</div>
-          <div class=3D"cs-result-label">Equipment downtime costs reduced</=
-div>
-        </div>
-        <div class=3D"cs-result-divider"></div>
-        <div class=3D"cs-result-item">
-          <div class=3D"cs-result-number">-33%</div>
-          <div class=3D"cs-result-label">Fuel cost inefficiencies eliminate=
-d</div>
         </div>
       </div>
     </div>
@@ -1868,7 +1790,7 @@ transform: uppercase; color: var(--gold); margin-bottom: 24px; }
  1px solid var(--mid-gray); }
 
 .agg-metrics-inner { max-width: 1200px; margin: 0px auto; display: grid; gr=
-id-template-columns: repeat(4, 1fr); gap: 32px; text-align: center; }
+id-template-columns: repeat(3, 1fr); gap: 32px; text-align: center; }
 
 .agg-item { padding: 24px 16px; position: relative; }
 
@@ -2069,7 +1991,7 @@ mportant; }
 }
 
 @media (max-width: 968px) {
-  .agg-metrics-inner { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+  .agg-metrics-inner { grid-template-columns: repeat(3, 1fr); gap: 32px; }
   .agg-item:not(:last-child)::after { display: none; }
   .cs-body { grid-template-columns: 1fr; }
   .cs-header { flex-direction: column; gap: 12px; }

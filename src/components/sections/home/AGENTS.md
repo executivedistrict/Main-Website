@@ -22,6 +22,6 @@ process, metrics band, final CTA.
   header and three white cards, the content merged from the removed
   How We Work page. One column on mobile, three from `lg`.
 - `process-section.tsx` - 4-step engagement process grid.
-- `metrics-band.tsx` - ice results band with four navy figures plus the
+- `metrics-band.tsx` - ice results band with three navy figures plus the
   claims-policy footnote line (`metricsFootnote`).
 - `final-cta.tsx` - closing CTA copy plus the "What to expect" checklist box.

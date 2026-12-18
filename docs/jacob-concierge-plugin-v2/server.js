@@ -47,7 +47,6 @@ THE THREE CORE PROBLEMS WE SOLVE:
 PROVEN RESULTS:
 - $480K profit increase in first year for a services firm
 - 600% year-over-year revenue growth for a tech company
-- $2.1M recurring revenue backlog built in 18 months
 - 29% increase in billable utilization across a consulting firm
 
 IDEAL CLIENT PROFILE:

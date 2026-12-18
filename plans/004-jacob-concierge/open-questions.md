@@ -14,7 +14,6 @@ prospects, so the business owner needs to confirm or correct them:
 | --- | --- |
 | "$480K profit increase in first year for a services firm" | $480K annual profit increase, roofing contractor, 6 months |
 | "600% year-over-year revenue growth for a tech company" | 600% YOY assessment growth, health-tech platform |
-| "$2.1M recurring revenue backlog built in 18 months" | $2.1M recurring contract backlog, utility services, 90 days |
 | "29% increase in billable utilization across a consulting firm" | 29% increase in monthly billables, law firm, no added hours |
 | Offers a fractional **CTO** | Site offers CFOs, COOs, CMOs, and legal counsel only (no CTO) |
 | "Operators work inside the business 1-3 days per week" | Not stated anywhere on the site |

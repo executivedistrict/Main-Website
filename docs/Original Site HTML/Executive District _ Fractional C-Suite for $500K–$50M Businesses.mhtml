@@ -350,11 +350,6 @@ S STRIP =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
       <div class=3D"metric-label">Increase in monthly billables</div>
       <div class=3D"metric-context">Law firm =C2=B7 no added hours</div>
     </div>
-    <div class=3D"metric-item fade-up" style=3D"transition-delay: 0.3s;">
-      <div class=3D"metric-number">$2.1M</div>
-      <div class=3D"metric-label">Recurring contract backlog</div>
-      <div class=3D"metric-context">Utility services =C2=B7 90 days</div>
-    </div>
   </div>
 </section>
 
@@ -133369,7 +133364,7 @@ ight-gray); border-radius: 2px; border-top: 3px solid var(--gold); }
 d var(--mid-gray); border-bottom: 1px solid var(--mid-gray); }
 
 .metrics-inner { max-width: 1200px; margin: 0px auto; display: grid; grid-t=
-emplate-columns: repeat(4, 1fr); gap: 40px; text-align: center; }
+emplate-columns: repeat(3, 1fr); gap: 40px; text-align: center; }
 
 .metric-item { position: relative; }
 
@@ -133499,7 +133494,7 @@ t: cover; border-radius: 4px; }
   .pain-inner { grid-template-columns: 1fr; gap: 16px; }
   .pain-number { font-size: 56px; }
   .process-grid { grid-template-columns: repeat(2, 1fr); }
-  .metrics-inner { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+  .metrics-inner { grid-template-columns: repeat(3, 1fr); gap: 32px; }
   .metric-item:not(:last-child)::after { display: none; }
   .cta-close-inner { grid-template-columns: 1fr; }
   .expect-list { grid-template-columns: 1fr; }
